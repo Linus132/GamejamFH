@@ -10,7 +10,6 @@
 ![Game Jam](https://img.shields.io/badge/Game%20Jam-48h-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-<!-- Replace with a real gameplay capture (see docs/screenshots/README.md) -->
 ![Gameplay](docs/screenshots/gameplay.gif)
 
 </div>
@@ -48,10 +47,11 @@ The game was created from scratch by a team of three in one weekend at the
 
 ## Screenshots
 
-| Main menu | Gameplay |
+| Main menu | Fire power-up: defending the carrot |
 |---|---|
 | ![Main menu](docs/screenshots/main-menu.png) | ![Gameplay](docs/screenshots/gameplay.png) |
-| ![Power-up](docs/screenshots/powerup.png) | ![Enemies](docs/screenshots/enemies.png) |
+| **Water power-up** | **Fire vs. elemental enemies** |
+| ![Water power-up](docs/screenshots/powerup.png) | ![Enemies](docs/screenshots/enemies.png) |
 
 ## Controls
 
