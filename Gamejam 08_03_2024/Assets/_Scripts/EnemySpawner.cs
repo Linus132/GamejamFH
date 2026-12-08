@@ -23,14 +23,14 @@ public class EnemySpawner : MonoBehaviour
         timer-= Time.deltaTime;
         if(timer < 0)
         {
-            int r = Random.Range(0, spawnPoints.Count-1);
+            int r = Random.Range(0, spawnPoints.Count);
             SpawnEnemy(spawnPoints[r].position);
             timer = enemyInterval;
         }
     }
     void SpawnEnemy(Vector3 position)
     {
-        int e = Random.Range(0, enemyTypes.Count-1);
+        int e = Random.Range(0, enemyTypes.Count);
         Instantiate(enemyTypes[e], position, Quaternion.identity);
     }
 

@@ -23,7 +23,9 @@ public class Enemy : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        target = GameObject.FindGameObjectWithTag("Carrot").GetComponent<Transform>();
+        GameObject carrot = GameObject.FindGameObjectWithTag("Carrot");
+        if (carrot != null)
+            target = carrot.transform;
         rb = GetComponent<Rigidbody>();
         
     }
@@ -49,7 +51,9 @@ public class Enemy : MonoBehaviour
     {
         health -= damage;
         if (health <= 0)
-        { 
+        {
+            if (deathVfx != null)
+                Instantiate(deathVfx, transform.position + new Vector3(0, 1, 0), Quaternion.identity);
             Destroy(gameObject);
         }
     }
@@ -69,8 +73,10 @@ public class Enemy : MonoBehaviour
         CarrotSystem carrotSystem;
         if(collision.gameObject.TryGetComponent<CarrotSystem>(out carrotSystem))
         {
-            Instantiate(deathVfx, transform.position + new Vector3(0,1,0),Quaternion.identity);
+            if (deathVfx != null)
+                Instantiate(deathVfx, transform.position + new Vector3(0,1,0),Quaternion.identity);
             Destroy(gameObject);
+            return;
         }
 
 

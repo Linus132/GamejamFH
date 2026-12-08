@@ -8,7 +8,7 @@ public class EnemyColisionHandler : MonoBehaviour
 
     private void Start()
     {
-        EnemyhealthSystem = new EnemyHealthSystem();
+        EnemyhealthSystem = GetComponent<EnemyHealthSystem>();
     }
     private void OnCollisionEnter(Collision collision)
     {

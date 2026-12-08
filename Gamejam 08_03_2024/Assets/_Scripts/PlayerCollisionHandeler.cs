@@ -8,7 +8,7 @@ public class PlayerCollisionHandeler : MonoBehaviour
     PlayerHealthSystem healthSystem;
     private void Start()
     {
-        healthSystem = new PlayerHealthSystem();
+        healthSystem = GetComponent<PlayerHealthSystem>();
     }
     private void OnCollisionEnter(Collision collision)
     {
@@ -27,7 +27,7 @@ public class PlayerCollisionHandeler : MonoBehaviour
         }
 
         Enemy enemy;
-        if (collision.gameObject.TryGetComponent<Enemy>(out enemy))
+        if (healthSystem != null && collision.gameObject.TryGetComponent<Enemy>(out enemy))
         {
             healthSystem.TakeDamage(enemy.damage);
         }
